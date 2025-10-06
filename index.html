@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Diseño Responsivo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Guía de Diseño Responsivo</h1>
+        <nav id="main-menu">
+            <ul>
+                <li><a href="#section1">1. Color de Fondo</a></li>
+                <li><a href="#section2">2. Breakpoints</a></li>
+                <li><a href="#section3">3. Mobile First</a></li>
+                <li><a href="#section4">4. Desktop First</a></li>
+                <li><a href="#section5">5. Menú Adaptativo</a></li>
+                <li><a href="#section6">6. Tamaño de Fuentes</a></li>
+                <li><a href="#section7">7. Galería Goku</a></li>
+                <li><a href="#section8">8. Tarjetas</a></li>
+                <li><a href="#section9">9. Estilos de Impresión</a></li>
+                <li><a href="#section10">10. Formulario</a></li>
+                <li><a href="#section11">11. Unidades Relativas</a></li>
+                <li><a href="#section12">12. Imágenes Adaptativas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="section1">
+            <h2>1. Cambia el color de fondo usando media queries</h2>
+            <p>El fondo cambia de color según el ancho de la pantalla.</p>
+            <div class="color-box">Ejemplo de caja con color dinámico</div>
+        </section>
+
+        <section id="section2">
+            <h2>2. Breakpoints comunes (768px, 992px, 1200px)</h2>
+            <p>La disposición de este elemento cambia en los breakpoints.</p>
+            <div class="layout-box">
+                <div class="item">Item 1</div>
+                <div class="item">Item 2</div>
+                <div class="item">Item 3</div>
+            </div>
+        </section>
+
+        <section id="section3">
+            <h2>3. Estrategia Mobile First</h2>
+            <p>Diseño que comienza desde móviles y escala hacia arriba.</p>
+            <div class="mobile-first">
+                <div class="mf-item">Móvil</div>
+                <div class="mf-item">Tablet</div>
+                <div class="mf-item">Desktop</div>
+            </div>
+        </section>
+
+        <section id="section4">
+            <h2>4. Estrategia Desktop First</h2>
+            <p>Diseño que comienza desde desktop y escala hacia abajo.</p>
+            <div class="desktop-first">
+                <div class="df-item">Desktop</div>
+                <div class="df-item">Tablet</div>
+                <div class="df-item">Móvil</div>
+            </div>
+        </section>
+
+        <section id="section5">
+            <h2>5. Menú según el tamaño del dispositivo</h2>
+            <p>El menú cambia su disposición en móviles.</p>
+            <nav class="responsive-menu">
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Acerca</a></li>
+                    <li><a href="#">Servicios</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </nav>
+        </section>
+
+        <section id="section6">
+            <h2>6. Tamaño de fuentes con media queries</h2>
+            <p>El tamaño de la fuente cambia según el ancho del viewport.</p>
+            <p class="responsive-text">Texto que cambia de tamaño</p>
+        </section>
+
+        <section id="section7">
+            <h2>7. Galería de Goku adaptable</h2>
+            <p>Galería con columnas variables.</p>
+            <div class="gallery">
+                <img src="imagenes/goku_normal.webp" alt="Goku Normal">
+                <img src="imagenes/gohan.webp" alt="Gohan">
+                <img src="imagenes/vegeta_normal.webp" alt="Vegeta Normal">
+                <img src="imagenes/ginyu.webp" alt="Ginyu">
+                <img src="imagenes/ginyu_force.webp" alt="Ginyu Force">
+                <img src="imagenes/gotenks_Artwork.webp" alt="Gotenks Artwork">
+            </div>
+        </section>
+
+        <section id="section8">
+            <h2>8. Diseño de tarjeta que se apila en móviles</h2>
+            <p>Tarjetas que se apilan en móviles y se alinean en escritorio.</p>
+            <div class="cards">
+                <div class="card">
+                    <h3>Tarjeta 1</h3>
+                    <p>Contenido de la tarjeta 1.</p>
+                </div>
+                <div class="card">
+                    <h3>Tarjeta 2</h3>
+                    <p>Contenido de la tarjeta 2.</p>
+                </div>
+                <div class="card">
+                    <h3>Tarjeta 3</h3>
+                    <p>Contenido de la tarjeta 3.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="section9">
+            <h2>9. Estilos para impresión</h2>
+            <p>Esta sección tiene estilos específicos para impresión.</p>
+            <div class="print-section">
+                <h3>Contenido para imprimir</h3>
+                <p>Este texto se ve diferente al imprimir.</p>
+            </div>
+        </section>
+
+        <section id="section10">
+            <h2>10. Formulario que se reorganiza</h2>
+            <p>El formulario cambia su disposición según el dispositivo.</p>
+            <form class="responsive-form">
+                <div class="form-group">
+                    <label for="name">Nombre:</label>
+                    <input type="text" id="name" name="name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje:</label>
+                    <textarea id="message" name="message"></textarea>
+                </div>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <section id="section11">
+            <h2>11. Media queries con unidades relativas (em/rem)</h2>
+            <p>Usando em/rem para tamaños relativos.</p>
+            <div class="relative-units">
+                <p class="em-text">Texto con em</p>
+                <p class="rem-text">Texto con rem</p>
+            </div>
+        </section>
+
+        <section id="section12">
+            <h2>12. Imagen distinta según el tamaño de la pantalla</h2>
+            <p>La imagen cambia según el ancho de la pantalla.</p>
+            <picture>
+                <source media="(min-width: 1200px)" srcset="https://via.placeholder.com/800x400/000000/ffffff?text=Desktop">
+                <source media="(min-width: 768px)" srcset="https://via.placeholder.com/600x300/808080/ffffff?text=Tablet">
+                <img src="https://via.placeholder.com/400x200/c0c0c0/000000?text=Mobile" alt="Imagen adaptativa">
+            </picture>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Guía de Diseño Responsivo</p>
+    </footer>
+</body>
+</html>

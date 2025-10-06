@@ -1,0 +1,390 @@
+/* Basic Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: lightblue;
+    color: #333;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav li {
+    margin: 0 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    padding: 1rem;
+}
+
+section {
+    margin-bottom: 2rem;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Section 1: Color changes */
+.color-box {
+    width: 100%;
+    height: 100px;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+/* Section 2: Layout changes */
+.layout-box {
+    display: flex;
+    flex-direction: column;
+}
+
+.item {
+    background-color: #f0f0f0;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    text-align: center;
+}
+
+/* Section 3: Mobile First */
+.mobile-first {
+    display: flex;
+    flex-direction: column;
+}
+
+.mf-item {
+    background-color: lightgreen;
+    padding: 1rem;
+    margin: 0.5rem 0;
+}
+
+/* Section 4: Desktop First */
+.desktop-first {
+    display: flex;
+    flex-direction: row;
+}
+
+.df-item {
+    background-color: lightcoral;
+    padding: 1rem;
+    margin: 0 0.5rem;
+    flex: 1;
+}
+
+/* Section 5: Responsive Menu */
+.responsive-menu ul {
+    display: flex;
+    flex-direction: row;
+}
+
+.responsive-menu li {
+    margin: 0 1rem;
+}
+
+/* Section 6: Responsive Text */
+.responsive-text {
+    font-size: 1rem;
+}
+
+/* Section 7: Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+}
+
+/* Section 8: Cards */
+.cards {
+    display: flex;
+    flex-direction: column;
+}
+
+.card {
+    background-color: #f9f9f9;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    border: 1px solid #ddd;
+}
+
+/* Section 9: Print */
+.print-section {
+    background-color: white;
+    color: black;
+}
+
+/* Section 10: Form */
+.responsive-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.5rem;
+}
+
+/* Section 11: Relative Units */
+.relative-units .em-text {
+    font-size: 1.2em;
+}
+
+.relative-units .rem-text {
+    font-size: 1.2rem;
+}
+
+/* Section 12: Adaptive Images - handled in HTML with picture */
+
+/* Media Queries */
+
+/* Mobile First: min-width */
+
+/* Tablet: 768px */
+@media (min-width: 768px) {
+    body {
+        background-color: lightgreen;
+    }
+
+    .color-box {
+        background-color: green;
+    }
+
+    .layout-box {
+        flex-direction: row;
+    }
+
+    .item {
+        flex: 1;
+        margin: 0 0.5rem;
+    }
+
+    .mobile-first {
+        flex-direction: row;
+    }
+
+    .mf-item {
+        flex: 1;
+    }
+
+    .desktop-first {
+        flex-direction: row;
+    }
+
+    .df-item {
+        flex: 1;
+    }
+
+    .responsive-menu ul {
+        flex-direction: row;
+    }
+
+    .responsive-text {
+        font-size: 1.2rem;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+
+    .cards {
+        flex-direction: row;
+    }
+
+    .card {
+        flex: 1;
+        margin: 0 0.5rem;
+    }
+
+    .responsive-form {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .form-group {
+        flex: 1 1 45%;
+        margin-right: 1rem;
+    }
+
+    .relative-units .em-text {
+        font-size: 1.5em;
+    }
+
+    .relative-units .rem-text {
+        font-size: 1.5rem;
+    }
+}
+
+/* Desktop: 992px */
+@media (min-width: 992px) {
+    body {
+        background-color: lightyellow;
+    }
+
+    .color-box {
+        background-color: yellow;
+    }
+
+    .layout-box {
+        justify-content: space-between;
+    }
+
+    .mobile-first {
+        justify-content: space-around;
+    }
+
+    .desktop-first {
+        justify-content: space-between;
+    }
+
+    .responsive-text {
+        font-size: 1.5rem;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+
+    .cards {
+        justify-content: space-between;
+    }
+
+    .responsive-form {
+        flex-direction: row;
+    }
+
+    .form-group {
+        flex: 1 1 30%;
+    }
+
+    .relative-units .em-text {
+        font-size: 1.8em;
+    }
+
+    .relative-units .rem-text {
+        font-size: 1.8rem;
+    }
+}
+
+/* Large Desktop: 1200px */
+@media (min-width: 1200px) {
+    body {
+        background-color: lightpink;
+    }
+
+    .color-box {
+        background-color: pink;
+    }
+
+    .responsive-text {
+        font-size: 2rem;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+
+    .relative-units .em-text {
+        font-size: 2em;
+    }
+
+    .relative-units .rem-text {
+        font-size: 2rem;
+    }
+}
+
+/* Desktop First: max-width */
+
+/* For section 4, but since it's already row, perhaps adjust */
+
+/* For menu on small screens */
+@media (max-width: 767px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav li {
+        margin: 0.5rem 0;
+    }
+
+    .responsive-menu ul {
+        flex-direction: column;
+    }
+
+    .responsive-menu li {
+        margin: 0.5rem 0;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .responsive-form {
+        flex-direction: column;
+    }
+
+    .form-group {
+        margin-right: 0;
+    }
+}
+
+/* Print Styles */
+@media print {
+    body {
+        background-color: white;
+        color: black;
+    }
+
+    header, footer, nav {
+        display: none;
+    }
+
+    .print-section {
+        border: 2px solid black;
+        page-break-inside: avoid;
+    }
+
+    .print-section h3 {
+        color: black;
+    }
+}
